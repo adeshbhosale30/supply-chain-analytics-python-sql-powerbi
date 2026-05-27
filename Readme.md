@@ -1,6 +1,3 @@
-Here's the complete raw README markdown code — copy everything below:
-
-```markdown
 # 📊 Global Supply Chain Analytics Dashboard
 
 An end-to-end Business Intelligence project focused on analyzing global supply chain performance, delivery efficiency, profitability leakage, product intelligence, and predictive forecasting using **Python, MySQL, SQL, Power BI, and Jupyter Notebook**.
@@ -471,4 +468,3 @@ Embed predictive models into monthly operational reviews to shift the business f
 https://www.linkedin.com/in/adeshbhosale/
 
 ---
-```
